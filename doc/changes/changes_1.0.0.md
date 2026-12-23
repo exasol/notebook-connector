@@ -2,7 +2,7 @@
 ## Summary
 
 This release of the Notebook Connector evolves the prior `SlctManager` interface to
-* Support building SLCs with GPU support, requiring a special flavor, e.g. [template-Exasol-8-python-3.10-cuda-conda](https://github.com/exasol/script-languages/tree/master/flavors/template-Exasol-8-python-3.10-cuda-conda)
+* Support building SLCs with GPU support, requiring a special flavor, e.g. [template-Exasol-8-python-3.10-cuda-conda](https://github.com/exasol/script-languages/tree/04f0684913bb607efff09f463c77f33f85d7dd76/flavors/template-Exasol-8-python-3.10-cuda-conda)
 * Incl. isolating various SLC sessions regarding flavors, Git clones and working directories.
 
 The release comes with breaking changes:
